@@ -1,7 +1,7 @@
 ## This page describes the architecture of the Moodle software.
 ### Description of high level sections:
 1) Below is a diagram depicting a high level description of the event-based architecture of Moodle. There are 2 examples, one involving a student user and one involving a lecturer user who trigger events. 
-![High Level Diagram](https://github.com/theWronskians/moodle_dev/blob/master/Diagrams/HighLevel.png)
+![High Level Diagram](https://github.com/TheWronkskians/WitsMoodleMarkerExtensions/blob/master/Diagrams/HighLevel.png)
 
 ### Description of viewpoints:
 **Development view:**  
